@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My portfolio</title>
+<meta name="claude:search" content="A personal portfolio website with three pages: About me, My work and Order. It introduces a Roblox and web developer, with a dark studio look with pink to blue gradients and an order request form.">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0a0d;--ink:#fff;--mute:#a5a5ae;--card:#15151b;--line:#26262f;--grad:linear-gradient(120deg,#f48ae8,#9fdcf5);box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+body{background:radial-gradient(900px 500px at 80% 0,#1b2326,transparent),radial-gradient(700px 400px at 10% 0,#1a1019,transparent),var(--bg);background-repeat:no-repeat;background-color:var(--bg);color:var(--ink);font:16px/1.6 'Open Sans',system-ui,sans-serif;min-height:100vh}
+nav,main{max-width:1100px;margin:auto;padding:16px 24px}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:20px}
+nav a{color:var(--mute);text-decoration:none;font-weight:600;font-size:.9rem}
+nav a[aria-current]{color:var(--ink)}
+nav .logo{color:var(--ink);font-weight:800;font-size:1.15rem;margin-right:12px}
+nav .cta{margin-left:auto;background:var(--grad);color:#0a0a0d;padding:12px 28px;border-radius:40px;font-weight:800}
+h1{font-size:clamp(2rem,5vw,2.8rem);line-height:1.15;margin-bottom:16px}
+h2{font-size:1.15rem}
+p{color:var(--mute);max-width:65ch;margin-bottom:14px}
+#p-about{display:flex;flex-wrap:wrap;gap:48px;align-items:center;justify-content:center;min-height:70vh}
+#p-about svg{width:min(70vw,300px)}
+#p-about div{flex:1 1 360px}
+#p-work h1,#p-order h1{margin:32px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.work{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.work div:last-child{padding:16px 18px}
+.pic{aspect-ratio:16/9;background:linear-gradient(135deg,#d930e8,#3a1d5c)}
+.work:nth-of-type(2) .pic{background:linear-gradient(135deg,#8fe4f2,#3b3fa8)}
+.work:nth-of-type(3) .pic{background:linear-gradient(135deg,#f9a8ee,#5a3fd1)}
+form{display:grid;gap:16px;max-width:520px}
+label{display:grid;gap:6px;font-weight:600}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:11px;width:100%}
+button{font:800 1rem 'Open Sans',system-ui,sans-serif;background:var(--grad);color:#0a0a0d;border:0;border-radius:40px;padding:13px 28px;cursor:pointer;justify-self:start}
+:focus-visible{outline:3px solid #9fdcf5;outline-offset:2px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<nav>
+<a class="logo" href="#about">◆ TYLER</a><a href="#about">Home</a><a href="#work">Work</a><a class="cta" href="#order">ORDER</a>
+</nav>
+<main>
+<section id="p-about">
+<svg viewBox="0 0 200 220" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#b9f3f7"/><stop offset=".5" stop-color="#b49cf5"/><stop offset="1" stop-color="#d414e0"/></linearGradient></defs><path d="M100 5 190 80 100 215 10 80Z" fill="url(#g)"/><path d="M100 5 135 80 100 215 65 80Z" fill="#fff" opacity=".25"/><path d="M10 80H190L100 215Z" fill="#60108a" opacity=".22"/></svg>
+<div><h1>Hi, I’m Tyler.<br>I build games and systems.</h1>
+<p>I’m a 17-year-old programmer with over 5 years of development experience, mostly in Roblox game development and Lua scripting.</p>
+<p>I’ve also learned C++ and spent over a year on web development and design. I like creating new systems, solving hard problems and taking on projects that push me to learn.</p></div>
+</section>
+<section id="p-work" hidden>
+<h1>My work</h1>
+<div class="grid">
+<article class="work"><div class="pic"></div><div><h2>Project one</h2><p>Bla bla. What it is and what you did.</p></div></article>
+<article class="work"><div class="pic"></div><div><h2>Project two</h2><p>Bla bla. What it is and what you did.</p></div></article>
+<article class="work"><div class="pic"></div><div><h2>Project three</h2><p>Bla bla. What it is and what you did.</p></div></article></div>
+</section>
+<section id="p-order" hidden>
+<h1>Order</h1>
+<p>Fill this in, copy your request and send it to me.</p>
+<form id="f">
+<label>What would you like?<select id="t"><option>Roblox game or system</option><option>Lua scripting</option><option>Website design and development</option><option>Something else</option></select></label>
+<label>Details<textarea id="d" rows="4" required></textarea></label>
+<label>When do you need it?<input id="w" type="date"></label>
+<button>Copy my request</button>
+<p id="s" role="status"></p>
+<textarea id="o" rows="5" readonly hidden aria-label="Your request"></textarea>
+</form>
+</section>
+</main>
+<script>
+function show(){var h=location.hash.slice(1);if(!['about','work','order'].includes(h))h='about';
+['about','work','order'].forEach(function(n){document.getElementById('p-'+n).hidden=n!==h;var a=document.querySelector('a[href="#'+n+'"]');n===h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});scrollTo(0,0)}
+addEventListener('hashchange',show);show();
+var f=document.getElementById('f'),o=document.getElementById('o'),s=document.getElementById('s');
+f.addEventListener('submit',function(e){e.preventDefault();
+o.value='Order: '+t.value+'\nDetails: '+d.value+'\nNeeded by: '+(w.value||'no date');
+function fail(){o.hidden=false;o.select();s.textContent='Select the text below and copy it.'}
+try{navigator.clipboard.writeText(o.value).then(function(){s.textContent='Copied. Now send it to me.'},fail)}catch(x){fail()}});
+</script>
+</body>
+</html>
