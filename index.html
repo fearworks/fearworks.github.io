@@ -4,12 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>My portfolio</title>
-<meta name="claude:search" content="A personal portfolio website with three pages: About me, My work and Order. It introduces a Roblox and web developer, with a dark studio look with pink to blue gradients and an order request form.">
+<meta name="claude:search" content="A personal portfolio website with four pages: About me, My work, Order and Terms. It introduces a Roblox and web developer, with a dark studio look with a violet accent and an order request form.">
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fearworks.github.io/">
+<meta property="og:title" content="Tyler | Roblox and web developer">
+<meta property="og:description" content="Lua scripting, Roblox games and websites. Open for orders.">
+<meta property="og:image" content="https://fearworks.github.io/gem.png">
+<meta name="theme-color" content="#a78bfa">
+<link rel="icon" href="https://fearworks.github.io/gem.png">
 <style>
-:root{color-scheme:dark;--bg:#0a0a0d;--ink:#fff;--mute:#a5a5ae;--card:#15151b;--line:#26262f;--grad:linear-gradient(120deg,#f48ae8,#9fdcf5);box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+:root{color-scheme:dark;--bg:#0a0a0d;--ink:#fff;--mute:#a5a5ae;--card:#15151b;--line:#26262f;--grad:#a78bfa;box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box;margin:0}
-body{background:radial-gradient(900px 500px at 80% 0,#1b2326,transparent),radial-gradient(700px 400px at 10% 0,#1a1019,transparent),var(--bg);background-repeat:no-repeat;background-color:var(--bg);color:var(--ink);font:16px/1.6 'Open Sans',system-ui,sans-serif;min-height:100vh}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 'Open Sans',system-ui,sans-serif;min-height:100vh}
 nav,main{max-width:1100px;margin:auto;padding:16px 24px}
 nav{display:flex;flex-wrap:wrap;align-items:center;gap:20px}
 nav a{color:var(--mute);text-decoration:none;font-weight:600;font-size:.9rem}
@@ -26,57 +33,87 @@ p{color:var(--mute);max-width:65ch;margin-bottom:14px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
 .work{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
 .work div:last-child{padding:16px 18px}
-.pic{aspect-ratio:16/9;background:linear-gradient(135deg,#d930e8,#3a1d5c)}
-.work:nth-of-type(2) .pic{background:linear-gradient(135deg,#8fe4f2,#3b3fa8)}
-.work:nth-of-type(3) .pic{background:linear-gradient(135deg,#f9a8ee,#5a3fd1)}
+.pic{aspect-ratio:16/9;background:#2a2342}
 form{display:grid;gap:16px;max-width:520px}
 label{display:grid;gap:6px;font-weight:600}
 input,select,textarea{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:11px;width:100%}
 button{font:800 1rem 'Open Sans',system-ui,sans-serif;background:var(--grad);color:#0a0a0d;border:0;border-radius:40px;padding:13px 28px;cursor:pointer;justify-self:start}
-:focus-visible{outline:3px solid #9fdcf5;outline-offset:2px}
+:focus-visible{outline:3px solid #a78bfa;outline-offset:2px}
 [hidden]{display:none!important}
 </style>
 </head>
 <body>
 <nav>
-<a class="logo" href="#about">◆ TYLER</a><a href="#about">Home</a><a href="#work">Work</a><a class="cta" href="#order">ORDER</a>
+<a class="logo" href="#about">◆ TYLER</a><a href="#about">Home</a><a href="#work">Work</a><a href="#terms">Terms</a><a class="cta" href="#order">ORDER</a>
 </nav>
 <main>
 <section id="p-about">
-<svg viewBox="0 0 200 220" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#b9f3f7"/><stop offset=".5" stop-color="#b49cf5"/><stop offset="1" stop-color="#d414e0"/></linearGradient></defs><path d="M100 5 190 80 100 215 10 80Z" fill="url(#g)"/><path d="M100 5 135 80 100 215 65 80Z" fill="#fff" opacity=".25"/><path d="M10 80H190L100 215Z" fill="#60108a" opacity=".22"/></svg>
+<svg viewBox="0 0 200 220" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c4b0fc"/><stop offset="1" stop-color="#8b6cf0"/></linearGradient></defs><path d="M100 5 190 80 100 215 10 80Z" fill="url(#g)"/><path d="M100 5 135 80 100 215 65 80Z" fill="#fff" opacity=".25"/><path d="M10 80H190L100 215Z" fill="#3b2a78" opacity=".22"/></svg>
 <div><h1>Hi, I’m Tyler.<br>I build games and systems.</h1>
 <p>I’m a 17-year-old programmer with over 5 years of development experience, mostly in Roblox game development and Lua scripting.</p>
 <p>I’ve also learned C++ and spent over a year on web development and design. I like creating new systems, solving hard problems and taking on projects that push me to learn.</p></div>
+<div style="flex-basis:100%"><h2>What I work with</h2><p>Lua and Roblox scripting, C++, web development and design.</p></div>
+<div style="flex-basis:100%"><h2>Reviews</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:12px 0"><blockquote style="background:var(--card);border-left:4px solid #a78bfa;border-radius:10px;padding:16px 20px;margin:0"><div style="color:#a78bfa" aria-label="5 out of 5 stars">★★★★★</div><p>“Fast service and affordable prices! It was ready about a week earlier than we had discussed, and he let me change some small things I didn’t like for free. Definitely recommend.”</p><div>danz_0007</div></blockquote><blockquote style="background:var(--card);border-left:4px solid #a78bfa;border-radius:10px;padding:16px 20px;margin:0"><div style="color:#a78bfa" aria-label="5 out of 5 stars">★★★★★</div><p>“The service is 5/5, to be honest, and I’ll come back for sure.”</p><div aria-label="M, anonymous">M<span aria-hidden="true" style="filter:blur(5px);user-select:none">xxxxxx</span></div></blockquote><blockquote style="background:var(--card);border-left:4px solid #a78bfa;border-radius:10px;padding:16px 20px;margin:0"><div style="color:#a78bfa" role="img" aria-label="4.5 out of 5 stars">★★★★<span style="background:linear-gradient(90deg,#a78bfa 50%,#4a4a57 50%);-webkit-background-clip:text;background-clip:text;color:transparent">★</span></div><p>“Loved it! He was always kind and designed a website for me that I really liked. He was fast, and his work was very affordable.”</p><div>Bryan</div></blockquote></div></div>
 </section>
 <section id="p-work" hidden>
 <h1>My work</h1>
 <div class="grid">
-<article class="work"><div class="pic"></div><div><h2>Project one</h2><p>Bla bla. What it is and what you did.</p></div></article>
-<article class="work"><div class="pic"></div><div><h2>Project two</h2><p>Bla bla. What it is and what you did.</p></div></article>
-<article class="work"><div class="pic"></div><div><h2>Project three</h2><p>Bla bla. What it is and what you did.</p></div></article></div>
+<article class="work"><div class="pic"></div><div><h2>Round-based game loop</h2><p><b>Sample, replace with your project.</b> Lobby, team selection, timer and rewards, scripted in Lua.</p></div></article>
+<article class="work"><div class="pic"></div><div><h2>Inventory and shop system</h2><p><b>Sample, replace with your project.</b> Buying, equipping and saving items with server-side checks.</p></div></article>
+<article class="work"><div class="pic"></div><div><h2>Data saving module</h2><p><b>Sample, replace with your project.</b> Player progress stored with retries so nothing gets lost.</p></div></article>
+</div>
 </section>
 <section id="p-order" hidden>
 <h1>Order</h1>
-<p>Fill this in, copy your request and send it to me.</p>
+<p style="color:#a78bfa;font-weight:800">● Open for orders</p>
+<div class="grid" style="margin-bottom:28px">
+<article class="work"><div style="padding:18px"><h2>Small Lua script</h2><p>One script, tweak or bug fix.<br><b>From $5</b></p></div></article>
+<article class="work"><div style="padding:18px"><h2>Advanced Lua system</h2><p>Data saving, inventory, combat, shops or round systems with server-side checks.<br><b>From $15</b></p></div></article>
+<article class="work"><div style="padding:18px"><h2>Full Roblox game</h2><p>Gameplay, systems, UI and testing, paid in milestones. Art and models quoted separately.<br><b>From $50</b></p></div></article>
+<article class="work"><div style="padding:18px"><h2>Website</h2><p>Design and development of a small site.<br><b>From $30</b></p></div></article>
+</div>
+<p>1. Send your request. 2. We agree on scope, price and date. 3. I build it and you test it.</p>
 <form id="f">
-<label>What would you like?<select id="t"><option>Roblox game or system</option><option>Lua scripting</option><option>Website design and development</option><option>Something else</option></select></label>
+<label>Your Discord username or email<input id="c" required></label>
+<label>What would you like?<select id="t"><option>Small Lua script or bug fix</option><option>Advanced Lua system</option><option>Full Roblox game</option><option>Website design and development</option><option>Something else</option></select></label>
 <label>Details<textarea id="d" rows="4" required></textarea></label>
 <label>When do you need it?<input id="w" type="date"></label>
-<button>Copy my request</button>
+<label style="display:flex;gap:10px;font-weight:400"><input type="checkbox" required style="width:auto">I agree to the terms</label>
+<button id="b">Send request</button>
 <p id="s" role="status"></p>
 <textarea id="o" rows="5" readonly hidden aria-label="Your request"></textarea>
 </form>
+<p><b>Prices are in US dollars. I may sometimes accept Robux, but rarely, so ask first.</b></p>
+<h2 style="margin-top:40px">Questions</h2>
+<details><summary>How much does it cost?</summary><p>It depends on the job. We agree on a price before I start.</p></details>
+<details><summary>How long does it take?</summary><p>It depends on the size. We agree on a date before I start.</p></details>
+<details><summary>Can I ask for changes?</summary><p>Yes. Small fixes to the agreed work are included.</p></details>
+</section>
+<section id="p-terms" hidden>
+<h1>Terms of service</h1>
+<h2>Orders</h2><p>A request isn’t an order until we both agree on the work, price and deadline in writing.</p>
+<h2>Payment</h2><p>Payment method and timing are agreed before work starts. Larger projects, such as full games, are paid in milestones. Prices are in US dollars. Robux is only accepted occasionally, by agreement.</p>
+<h2>Changes and revisions</h2><p>Small fixes to the agreed work are included. New features are a new request.</p>
+<h2>Cancellations</h2><p>Either side can cancel. Finished work and any refund are settled fairly based on what has been done.</p>
+<h2>Ownership</h2><p>You can use the finished work once it’s paid for. I may show it in my portfolio unless we agree otherwise.</p>
+<h2>Rules</h2><p>I don’t take on work that breaks Roblox’s rules or the law.</p>
+<h2>Your details</h2><p>What you send in the order form is only used to reply to you and do the work.</p>
 </section>
 </main>
 <script>
-function show(){var h=location.hash.slice(1);if(!['about','work','order'].includes(h))h='about';
-['about','work','order'].forEach(function(n){document.getElementById('p-'+n).hidden=n!==h;var a=document.querySelector('a[href="#'+n+'"]');n===h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});scrollTo(0,0)}
+function show(){var h=location.hash.slice(1);if(!['about','work','order','terms'].includes(h))h='about';
+['about','work','order','terms'].forEach(function(n){document.getElementById('p-'+n).hidden=n!==h;var a=document.querySelector('a[href="#'+n+'"]');n===h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});scrollTo(0,0)}
 addEventListener('hashchange',show);show();
+var FORM=''; // paste your Formspree form address between the quotes
 var f=document.getElementById('f'),o=document.getElementById('o'),s=document.getElementById('s');
+if(!FORM)document.getElementById('b').textContent='Copy my request';
 f.addEventListener('submit',function(e){e.preventDefault();
-o.value='Order: '+t.value+'\nDetails: '+d.value+'\nNeeded by: '+(w.value||'no date');
-function fail(){o.hidden=false;o.select();s.textContent='Select the text below and copy it.'}
-try{navigator.clipboard.writeText(o.value).then(function(){s.textContent='Copied. Now send it to me.'},fail)}catch(x){fail()}});
+var v={contact:c.value,order:t.value,details:d.value,needed_by:w.value||'no date'};
+o.value='From: '+v.contact+'\nOrder: '+v.order+'\nDetails: '+v.details+'\nNeeded by: '+v.needed_by;
+function fail(){o.hidden=false;o.select();s.textContent=FORM?'That didn’t send. Copy the text below and send it to me.':'Select the text below and copy it.'}
+if(FORM){s.textContent='Sending…';fetch(FORM,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(v)}).then(function(r){if(!r.ok)return fail();f.reset();s.textContent='Sent. I’ll reply soon.'},fail)}
+else try{navigator.clipboard.writeText(o.value).then(function(){s.textContent='Copied. Now send it to me.'},fail)}catch(x){fail()}});
 </script>
 </body>
 </html>
+
